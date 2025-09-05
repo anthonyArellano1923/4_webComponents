@@ -1,0 +1,30 @@
+[
+  {
+    "id": 1,
+    "name": "Hamburguesa Clásica",
+    "description": "Jugosa carne 100% res con queso cheddar y vegetales frescos.",
+    "price": 5500,
+    "imageUrl": "https://picsum.photos/seed/burger/300/200"
+  },
+  {
+    "id": 2,
+    "name": "Cheesecake de Frutilla",
+    "description": "Suave tarta de queso con base de galleta y frutillas frescas.",
+    "price": 4200,
+    "imageUrl": "https://picsum.photos/seed/cheesecake/300/200"
+  },
+  {
+    "id": 3,
+    "name": "Café Latte",
+    "description": "Espresso recién molido con leche vaporizada y espuma cremosa.",
+    "price": 2500,
+    "imageUrl": "https://picsum.photos/seed/latte/300/200"
+  },
+  {
+    "id": 4,
+    "name": "Combo Familiar",
+    "description": "4 hamburguesas, 4 papas fritas y 4 bebidas a elección.",
+    "price": 18900,
+    "imageUrl": "https://picsum.photos/seed/combo/300/200"
+  }
+]
