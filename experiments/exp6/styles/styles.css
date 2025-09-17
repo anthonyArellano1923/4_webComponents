@@ -1,0 +1,132 @@
+/* Contenedor principal */
+.productCard {
+  height: auto;
+  min-width: 320px;
+  max-width: 930px;
+  display: flex;
+  flex-direction: column;
+  border-radius: 10px;
+  background-color: rgb(237, 235, 235);
+}
+
+/* Contenedor de imagen */
+.productCard_imageContainer {
+  width: 100%;
+  min-height: 350px;
+  height: auto;
+  position: relative;
+  background-color: rgb(75, 80, 232);
+  border-top-left-radius: 10px;
+  border-top-right-radius: 10px;
+}
+
+/* Imagen */
+.productCard_imageContainer img {
+  margin: 0;
+  padding: 0;
+  width: 97%;
+  height: auto;
+  display: block;
+  position: absolute;
+  bottom: -75px;
+  right: 15px;
+}
+
+/* Marca del producto */
+.productCard__brands {
+  font-size: 44px;
+  color: rgba(83, 83, 83, 0.412);
+  margin: 0;
+  padding: 20px 15px 0 15px;
+  font-weight: 600;
+}
+
+/* Contenedor de descripción */
+.productCard__productDescription {
+  padding: 20px 12px 0px;
+  display: flex;
+  flex-direction: column;
+}
+
+.productCard__Text {
+  margin: 0;
+  padding: 0;
+}
+
+.productCard__productDescription h2 {
+  font-size: 32px;
+  display: inline-block;
+  margin-top: 20px;
+  margin-bottom: 4px;
+}
+
+.productCard__category {
+  font-size: 14px;
+  color: rgb(83, 83, 83);
+  margin: 0;
+  padding: 0;
+  font-weight: 500;
+}
+
+.productCard__productCTA {
+  display: flex;
+  justify-content: space-between;
+  margin-bottom: 12px;
+}
+
+.productCard__price {
+  font-weight: bold;
+  font-size: 24px;
+  color: rgba(83, 83, 83, 0.52);
+}
+
+.productCard__addToCartButton {
+  background-color: rgb(75, 80, 232);
+  border: none;
+  border-radius: 20px;
+  color: white;
+  font-size: 16px;
+  padding: 10px 20px;
+  cursor: pointer;
+}
+
+@media (min-width: 720px) {
+  .productCard {
+    flex-direction: row;
+    height: 500px;
+    margin: 0 auto;
+  }
+
+  .productCard__brands{
+    font-size: 150px;
+    padding: 30px 15px 0 15px;
+  }
+
+  .productCard_imageContainer {
+    width: 50%;
+    min-height: 100%;
+    border-top-right-radius: 0;
+    border-bottom-left-radius: 10px;
+  }
+  
+  .productCard_imageContainer img {
+      width: 147%;
+      top: 38px;
+      right: -10px;
+      bottom: 0;
+      z-index: 1;
+      transform: rotate(-23deg);
+      right: -66px;
+    }
+
+
+  .productCard__productDescription{
+    width: 50%;
+    padding: 52px;
+    justify-content: space-between;
+  }
+  .productCard__productDescription p{
+    padding-left: 10%;
+  }
+
+}

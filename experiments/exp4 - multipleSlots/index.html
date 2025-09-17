@@ -1,0 +1,23 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Document</title>
+  <style>
+    h1 {
+      color: red;
+    }
+    p {
+      color: black;
+    }
+  </style>
+</head>
+<body>
+  <slot-placer>
+    <h1 slot="title">Hello</h1>
+    <p slot="paragraph1">What?</p>
+  </slot-placer>
+  <script src="./index.js" type="module"></script>
+</body>
+</html>

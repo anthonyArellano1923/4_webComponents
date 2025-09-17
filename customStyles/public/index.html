@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>First Component</title>
+  <style>
+    body {
+      font-family: Arial, sans-serif;
+      padding: 20px;
+      background-color: #f0f0f0;
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+    }
+    my-element {
+      --primary-color: blueviolet;
+      --secondary-color: violet;
+    }
+    .second {
+      --primary-color: orange;
+    }
+    .third {
+      --secondary-color: lightblue;
+    } 
+  </style>
+</head>
+<body>
+  <my-element>
+    <span slot="title">Hello World 1</span>
+    <span slot="paragraph1">Go on, my beautiful princess.</span>
+  </my-element>
+    <my-element class="second">
+    <span slot="title">Hello World 2</span>
+    <span slot="paragraph1">Go on, my beautiful princess.</span>
+  </my-element>
+    <my-element class="third">
+    <span slot="title">Hello World 3</span>
+    <span slot="paragraph1">Go on, my beautiful princess.</span>
+  </my-element>
+  </article>
+  <script type="module" src="../src/components/my-element.js"></script>
+</body>
+</html>

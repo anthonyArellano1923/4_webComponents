@@ -1,0 +1,25 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Document</title>
+  <style>
+    user-card {
+      --card-background: coral;
+      --card-text-color: black;
+      --bio-text-color: rgb(34, 52, 155);
+      --bio-font-size: 0.9rem;
+    }
+  </style>
+</head>
+<body>
+  <user-card username="JohnDoe"
+  userRole="admin"
+  avatarUrl="https://www.w3schools.com/howto/img_avatar.png"
+  >
+    <span slot="bio">Lorem ipsum dolor sit amet, consectetur adipisicing elit. Alias asperiores ea totam quas accusantium illum necessitatibus laudantium quidem repellat. Explicabo suscipit maiores dolorem necessitatibus sit excepturi sunt fuga est eius.</span>
+  </user-card>
+  <script type="module" src="../src/index.js"></script>
+</body>
+</html>
